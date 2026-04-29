@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+recordings/
+output/
+logs/
+tests/poc_frames/
+tests/poc_audio/
+tests/poc_transcript.jsonl

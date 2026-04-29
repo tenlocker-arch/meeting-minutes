@@ -1,0 +1,29 @@
+[project]
+name = "meeting-minutes"
+version = "0.1.0"
+description = "Zoom/Teams等のWeb会議から議事録を自動生成するCLIツール"
+requires-python = ">=3.11"
+dependencies = [
+    "windows-capture",
+    "soundcard",
+    "soundfile",
+    "numpy",
+    "pillow",
+    "imagehash",
+    "python-docx",
+    "anthropic",
+    "deepgram-sdk==3.7.7",
+    "typer",
+    "rich",
+    "python-dotenv",
+    "pyyaml",
+    "pydantic",
+    "pygetwindow",
+    "pystray",
+]
+
+[project.scripts]
+meeting = "src.cli:app"
+
+[tool.uv]
+package = false

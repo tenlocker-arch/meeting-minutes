@@ -1,0 +1,23 @@
+# 議事録生成ツール 設定ファイル
+
+meeting:
+  language: ja
+  default_title_prefix: "議事録"
+
+models:
+  stt: nova-2
+  llm: claude-sonnet-4-5-20250929
+
+capture:
+  frame_interval_sec: 30
+  phash_threshold: 8
+  audio_sample_rate: 48000
+  stt_sample_rate: 16000
+
+output:
+  dir: ./output
+  keep_recordings: true
+
+templates:
+  format: ./templates/format.docx
+  example: ./templates/example.docx
